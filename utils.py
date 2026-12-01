@@ -2,6 +2,8 @@ import os
 from datetime import datetime
 import sys
 
+# se guarda los reportes.
+# Aqui se genera un archivo reporte con la fecha, el nombre del archivo y pues con los resultados de los hash.
 def guardar_reporte(alumno, nombre_archivo, resultados):
     # Usar la ruta absoluta del script principal para la carpeta 'reports'
     script_dir = os.path.abspath(os.path.dirname(sys.argv[0]))
@@ -48,3 +50,5 @@ def guardar_reporte(alumno, nombre_archivo, resultados):
         else:
             f.write("  ✅ No se detectaron niveles altos de similitud (>= 80%).\n")
         f.write("==================================================\n")
+
+# PD. Esto lo hice con IA por que me dio flojera :3

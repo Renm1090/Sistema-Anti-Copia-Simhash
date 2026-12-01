@@ -6,7 +6,7 @@ import os
 ctk.set_appearance_mode("Dark")
 ctk.set_default_color_theme("dark-blue")
 
-
+# pues esto es la interfaz, por que se supone que es un programa de escritorio para indetificar plagio entre archivos word XP
 class AppPrincipal(ctk.CTk):
     def __init__(self):
         super().__init__()

@@ -3,7 +3,10 @@ from db import create_bd, tarea_save
 from utils import guardar_reporte
 from datetime import datetime
 
-
+# Este es el archivo principal porque conecta todo.
+# Guarda la tarea en la DB, la compara con archivos anteriores y arma el reporte, 
+# cierra y guarda el reporte y devuelve el texto al usuario.
+# En resumen no se que hago estudiando una ingeniería si ni me gustan las matematicas :(
 def procesar_tarea(alumno, ruta_archivo):
     con, cursor = create_bd()
 
