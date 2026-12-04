@@ -3,7 +3,7 @@ import os
 
 # aqui se prepara la carpeta donde se va aguardar la DB, si no existe se crea una.
 # carpeta = "aqui va la ruta donde quieren que se aguarde la DB"
-carpeta = "D:/Tareas_hash/database"
+carpeta = "Tareas_hash/database"
 if not os.path.exists(carpeta):
     os.makedirs(carpeta)
 
