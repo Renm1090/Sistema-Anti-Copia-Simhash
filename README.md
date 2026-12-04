@@ -48,7 +48,6 @@ Sistema-Anti-Copia-Simhash/
 ├── data/
 │   └── db.py           # Base de datos SQLite
 ├── interfaz.py         # Interfaz gráfica (Flet) - punto de entrada
-├── requirements.txt
 ├── LICENSE
 └── README.md
 ```
@@ -59,7 +58,7 @@ Sistema-Anti-Copia-Simhash/
 
 - **Python 3.10 o superior**
 - **Git**
-- Dependencias de Python (se instalan con `requirements.txt`):
+- Dependencias de Python (se instalan a mano con `pip`, ver más abajo):
   - `flet`
   - `python-docx`
   - `simhash`
@@ -80,7 +79,7 @@ python -m venv venv
 venv\Scripts\activate
 
 # 3. Instalar dependencias
-pip install -r requirements.txt
+pip install flet python-docx simhash
 
 # 4. Ejecutar la aplicación
 python interfaz.py
@@ -105,7 +104,7 @@ python3 -m venv venv
 source venv/bin/activate
 
 # 3. Instalar dependencias
-pip install -r requirements.txt
+pip install flet python-docx simhash
 
 # 4. Ejecutar la aplicación
 python interfaz.py
@@ -127,7 +126,7 @@ python interfaz.py
 
 ## Instalación de las librerías
 
-Las librerías se instalan con `pip` (incluido con Python), preferiblemente dentro de un entorno virtual para no mezclarlas con otros proyectos. Las dependencias del proyecto son `flet`, `python-docx` y `simhash`, y están listadas en `requirements.txt`.
+Las librerías se instalan con `pip` (incluido con Python), preferiblemente dentro de un entorno virtual para no mezclarlas con otros proyectos. Las dependencias del proyecto son `flet`, `python-docx` y `simhash`, y se instalan con un solo comando.
 
 ### Windows
 
@@ -138,8 +137,8 @@ Desde la carpeta del proyecto, en PowerShell o CMD:
 python -m venv venv
 venv\Scripts\activate
 
-# Instalar todas las dependencias
-pip install -r requirements.txt
+# Instalar las dependencias
+pip install flet python-docx simhash
 
 # Verificar que quedaron instaladas
 pip list
@@ -148,10 +147,12 @@ pip list
 Para instalarlas una por una:
 
 ```powershell
-pip install flet python-docx simhash
+pip install flet
+pip install python-docx
+pip install simhash
 ```
 
-Si `pip` no se reconoce, usa `python -m pip install -r requirements.txt`.
+Si `pip` no se reconoce, usa `python -m pip install flet python-docx simhash`.
 
 ### Linux
 
@@ -162,8 +163,8 @@ Desde la carpeta del proyecto, en la terminal:
 python3 -m venv venv
 source venv/bin/activate
 
-# Instalar todas las dependencias
-pip install -r requirements.txt
+# Instalar las dependencias
+pip install flet python-docx simhash
 
 # Verificar que quedaron instaladas
 pip list
@@ -172,10 +173,12 @@ pip list
 Para instalarlas una por una:
 
 ```bash
-pip install flet python-docx simhash
+pip install flet
+pip install python-docx
+pip install simhash
 ```
 
-Si `pip` no se reconoce, usa `python3 -m pip install -r requirements.txt`. En Debian/Ubuntu, si falla la creación del entorno, instala antes `sudo apt install python3-venv`.
+Si `pip` no se reconoce, usa `python3 -m pip install flet python-docx simhash`. En Debian/Ubuntu, si falla la creación del entorno, instala antes `sudo apt install python3-venv`.
 
 ### Notas importantes
 
