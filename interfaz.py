@@ -14,7 +14,7 @@ for ruta in (RAIZ, os.path.join(RAIZ, "core"), os.path.join(RAIZ, "data")):
         sys.path.insert(0, ruta)
 
 
-from ui.reports.app import procesar_tarea
+from core.app import procesar_tarea
 
 
 # pues aqui puse todos los colores que use :3
