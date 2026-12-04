@@ -41,14 +41,13 @@ La interfaz está hecha con [Flet](https://flet.dev) y funciona en Windows y Lin
 
 ```
 Sistema-Anti-Copia-Simhash/
-├
 ├── core/
+│   ├── app.py          # Conecta todo: guarda, compara y arma el reporte
 │   ├── hashing.py      # Lectura del .docx, Simhash y cálculo de similitud
 │   └── utils.py        # Guardado del reporte en .txt
-│   └──app.py              # Conecta todo: guarda, compara y arma el reporte
 ├── data/
 │   └── db.py           # Base de datos SQLite
-├── interfaz.py     # Interfaz gráfica (Flet)
+├── interfaz.py         # Interfaz gráfica (Flet) - punto de entrada
 ├── requirements.txt
 ├── LICENSE
 └── README.md
@@ -60,7 +59,7 @@ Sistema-Anti-Copia-Simhash/
 
 - **Python 3.10 o superior**
 - **Git**
-- Dependencias de Python:
+- Dependencias de Python (se instalan con `requirements.txt`):
   - `flet`
   - `python-docx`
   - `simhash`
@@ -73,7 +72,7 @@ Abre **PowerShell** o **CMD**:
 
 ```powershell
 # 1. Clonar el repositorio
-git clone https://github.com/TU_USUARIO/Sistema-Anti-Copia-Simhash.git
+git clone https://github.com/Renm1090/Sistema-Anti-Copia-Simhash.git
 cd Sistema-Anti-Copia-Simhash
 
 # 2. Crear y activar un entorno virtual
@@ -84,7 +83,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 
 # 4. Ejecutar la aplicación
-python ui/interfaz.py
+python interfaz.py
 ```
 
 > Si PowerShell bloquea la activación del entorno, ejecuta una vez
@@ -98,7 +97,7 @@ Abre una terminal:
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/TU_USUARIO/Sistema-Anti-Copia-Simhash.git
+git clone https://github.com/Renm1090/Sistema-Anti-Copia-Simhash.git
 cd Sistema-Anti-Copia-Simhash
 
 # 2. Crear y activar un entorno virtual
@@ -109,7 +108,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 # 4. Ejecutar la aplicación
-python ui/interfaz.py
+python interfaz.py
 ```
 
 **Notas para Linux**
@@ -181,7 +180,7 @@ Si `pip` no se reconoce, usa `python3 -m pip install -r requirements.txt`. En De
 ### Notas importantes
 
 - Al activar el entorno verás `(venv)` al inicio de la línea de la terminal.
-- Las librerías se instalan **una sola vez**, pero el entorno hay que **activarlo cada vez** que abras una terminal nueva, antes de ejecutar `python ui/interfaz.py`.
+- Las librerías se instalan **una sola vez**, pero el entorno hay que **activarlo cada vez** que abras una terminal nueva, antes de ejecutar `python interfaz.py`.
 - En `pip list` deben aparecer `flet`, `python-docx` y `simhash`.
 
 ---
@@ -210,7 +209,7 @@ La carpeta se crea sola si no existe.
 
 ## Uso
 
-1. Ejecuta `python ui/interfaz.py`.
+1. Ejecuta `python interfaz.py`.
 2. Escribe el **nombre del alumno**.
 3. Haz clic en la zona de archivo y elige la tarea en `.docx`.
 4. Pulsa **Analizar tarea**.
