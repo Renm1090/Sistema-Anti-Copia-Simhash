@@ -60,7 +60,7 @@ Sistema-Anti-Copia-Simhash/
 
 - **Python 3.10 o superior**
 - **Git**
-- Dependencias de Python (se instalan con `requirements.txt`):
+- Dependencias de Python:
   - `flet`
   - `python-docx`
   - `simhash`
